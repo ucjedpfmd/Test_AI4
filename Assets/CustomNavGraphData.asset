@@ -1,0 +1,370 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e9eeae47f807a0458758c2eede5ea6c, type: 3}
+  m_Name: CustomNavGraphData
+  m_EditorClassIdentifier: 
+  vertices:
+  - {x: -1, y: 0.083, z: -0.667}
+  - {x: -1, y: 0.083, z: -1.833}
+  - {x: -2, y: 0.083, z: -1.833}
+  - {x: -2, y: 0.083, z: -4.167}
+  - {x: -1, y: 0.083, z: -4.167}
+  - {x: 0, y: 0.083, z: -4.333}
+  - {x: -4.333, y: 0.083, z: -4.167}
+  - {x: -4.333, y: 0.083, z: -1.833}
+  - {x: -2.667, y: 0.083, z: -2.5}
+  - {x: -2.667, y: 0.083, z: -3.5}
+  - {x: -1, y: 0.083, z: 0}
+  - {x: -4.333, y: 0.083, z: 0}
+  - {x: -0.333, y: 0.083, z: -3.5}
+  - {x: 0, y: 0.083, z: -1}
+  - {x: -0.333, y: 0.083, z: -2.5}
+  - {x: 3, y: 0.083, z: -3.167}
+  - {x: 4.5, y: 0.083, z: -3.167}
+  - {x: 4.5, y: 0.083, z: -4.333}
+  - {x: 1.167, y: 0.083, z: 0}
+  - {x: 4.5, y: 0.083, z: 0}
+  - {x: 3, y: 0.083, z: -0.833}
+  - {x: 2, y: 0.083, z: -0.833}
+  - {x: 2, y: 0.083, z: -3.167}
+  - {x: 1, y: 0.083, z: -0.833}
+  - {x: 1.333, y: 0.083, z: -1.5}
+  - {x: 4.5, y: 0.083, z: -0.833}
+  - {x: 3.667, y: 0.083, z: -2.5}
+  - {x: 3.667, y: 0.083, z: -1.5}
+  - {x: 1.333, y: 0.083, z: -2.5}
+  - {x: -4.333, y: 0.083, z: 1}
+  - {x: -3.667, y: 0.083, z: 1}
+  - {x: -2.167, y: 0.083, z: 1}
+  - {x: -1, y: 0.083, z: 1}
+  - {x: -4.333, y: 0.083, z: 3.167}
+  - {x: -3.667, y: 0.083, z: 3.167}
+  - {x: -4, y: 0.083, z: 2.833}
+  - {x: -4, y: 0.083, z: 1.333}
+  - {x: -1.833, y: 0.083, z: 1.333}
+  - {x: -1.833, y: 0.083, z: 2.667}
+  - {x: -2.333, y: 0.083, z: 3.167}
+  - {x: -0.667, y: 0.083, z: 3.167}
+  - {x: -1, y: 0.083, z: 2.833}
+  - {x: 0, y: 0.083, z: 4.5}
+  - {x: 0, y: 0.083, z: 3.167}
+  - {x: -4.333, y: 0.083, z: 4.5}
+  - {x: 0.667, y: 0.083, z: 3.167}
+  - {x: 4.5, y: 0.083, z: 4.5}
+  - {x: 4.5, y: 0.083, z: 3.667}
+  - {x: 2.5, y: 0.083, z: 3.667}
+  - {x: 1.167, y: 0.083, z: 2.667}
+  - {x: 2.167, y: 0.083, z: 3.333}
+  - {x: 2.5, y: 0.083, z: 1.5}
+  - {x: 4.5, y: 0.083, z: 1.5}
+  - {x: 2.167, y: 0.083, z: 1.833}
+  triangles:
+  - vertexA: 0
+    vertexB: 1
+    vertexC: 2
+    center: {x: -1.3333334, y: 0.083, z: -1.4443334}
+    neighbors: 070000000b000000
+  - vertexA: 3
+    vertexB: 4
+    vertexC: 5
+    center: {x: -1, y: 0.083, z: -4.2223334}
+    neighbors: 020000000a000000
+  - vertexA: 6
+    vertexB: 3
+    vertexC: 5
+    center: {x: -2.111, y: 0.083, z: -4.2223334}
+    neighbors: 0100000004000000
+  - vertexA: 7
+    vertexB: 2
+    vertexC: 8
+    center: {x: -3, y: 0.083, z: -2.0553334}
+    neighbors: 0500000008000000
+  - vertexA: 9
+    vertexB: 3
+    vertexC: 6
+    center: {x: -3, y: 0.083, z: -3.9446666}
+    neighbors: 0200000006000000
+  - vertexA: 7
+    vertexB: 8
+    vertexC: 9
+    center: {x: -3.2223332, y: 0.083, z: -2.611}
+    neighbors: 0300000006000000
+  - vertexA: 7
+    vertexB: 9
+    vertexC: 6
+    center: {x: -3.7776668, y: 0.083, z: -3.1666667}
+    neighbors: 0400000005000000
+  - vertexA: 10
+    vertexB: 0
+    vertexC: 2
+    center: {x: -1.3333334, y: 0.083, z: -0.8333333}
+    neighbors: 0000000008000000
+  - vertexA: 10
+    vertexB: 2
+    vertexC: 7
+    center: {x: -2.4443333, y: 0.083, z: -1.222}
+    neighbors: 030000000700000009000000
+  - vertexA: 10
+    vertexB: 7
+    vertexC: 11
+    center: {x: -3.2220001, y: 0.083, z: -0.611}
+    neighbors: 0800000021000000
+  - vertexA: 5
+    vertexB: 4
+    vertexC: 12
+    center: {x: -0.4443333, y: 0.083, z: -4}
+    neighbors: 010000000d000000
+  - vertexA: 1
+    vertexB: 0
+    vertexC: 13
+    center: {x: -0.6666667, y: 0.083, z: -1.1666666}
+    neighbors: 000000000c000000
+  - vertexA: 1
+    vertexB: 13
+    vertexC: 14
+    center: {x: -0.4443333, y: 0.083, z: -1.7776667}
+    neighbors: 0b0000000e000000
+  - vertexA: 5
+    vertexB: 12
+    vertexC: 14
+    center: {x: -0.222, y: 0.083, z: -3.4443333}
+    neighbors: 0a0000000e000000
+  - vertexA: 5
+    vertexB: 14
+    vertexC: 13
+    center: {x: -0.111, y: 0.083, z: -2.611}
+    neighbors: 0c0000000d0000001d000000
+  - vertexA: 15
+    vertexB: 16
+    vertexC: 17
+    center: {x: 4, y: 0.083, z: -3.5556667}
+    neighbors: 1200000017000000
+  - vertexA: 18
+    vertexB: 19
+    vertexC: 20
+    center: {x: 2.889, y: 0.083, z: -0.27766666}
+    neighbors: 110000001500000038000000
+  - vertexA: 18
+    vertexB: 20
+    vertexC: 21
+    center: {x: 2.0556667, y: 0.083, z: -0.5553333}
+    neighbors: 1000000016000000
+  - vertexA: 22
+    vertexB: 15
+    vertexC: 17
+    center: {x: 3.1666667, y: 0.083, z: -3.5556667}
+    neighbors: 0f00000013000000
+  - vertexA: 22
+    vertexB: 17
+    vertexC: 5
+    center: {x: 2.1666667, y: 0.083, z: -3.9443333}
+    neighbors: 120000001e000000
+  - vertexA: 23
+    vertexB: 21
+    vertexC: 24
+    center: {x: 1.4443334, y: 0.083, z: -1.0553333}
+    neighbors: 160000001b000000
+  - vertexA: 19
+    vertexB: 25
+    vertexC: 20
+    center: {x: 4, y: 0.083, z: -0.5553333}
+    neighbors: 1000000018000000
+  - vertexA: 21
+    vertexB: 23
+    vertexC: 18
+    center: {x: 1.3889999, y: 0.083, z: -0.5553333}
+    neighbors: 1100000014000000
+  - vertexA: 16
+    vertexB: 15
+    vertexC: 26
+    center: {x: 3.7223332, y: 0.083, z: -2.9446666}
+    neighbors: 0f00000019000000
+  - vertexA: 27
+    vertexB: 20
+    vertexC: 25
+    center: {x: 3.7223332, y: 0.083, z: -1.0553333}
+    neighbors: 150000001a000000
+  - vertexA: 25
+    vertexB: 16
+    vertexC: 26
+    center: {x: 4.2223334, y: 0.083, z: -2.1666667}
+    neighbors: 170000001a000000
+  - vertexA: 25
+    vertexB: 26
+    vertexC: 27
+    center: {x: 3.9446666, y: 0.083, z: -1.6110001}
+    neighbors: 1800000019000000
+  - vertexA: 13
+    vertexB: 23
+    vertexC: 24
+    center: {x: 0.7776666, y: 0.083, z: -1.111}
+    neighbors: 140000001c000000
+  - vertexA: 13
+    vertexB: 24
+    vertexC: 28
+    center: {x: 0.8886666, y: 0.083, z: -1.6666666}
+    neighbors: 1b0000001d000000
+  - vertexA: 13
+    vertexB: 28
+    vertexC: 5
+    center: {x: 0.4443333, y: 0.083, z: -2.611}
+    neighbors: 0e0000001c0000001e000000
+  - vertexA: 28
+    vertexB: 22
+    vertexC: 5
+    center: {x: 1.111, y: 0.083, z: -3.3333333}
+    neighbors: 130000001d000000
+  - vertexA: 11
+    vertexB: 29
+    vertexC: 30
+    center: {x: -4.111, y: 0.083, z: 0.6666667}
+    neighbors: 2200000024000000
+  - vertexA: 31
+    vertexB: 32
+    vertexC: 10
+    center: {x: -1.3889999, y: 0.083, z: 0.6666667}
+    neighbors: 2100000027000000
+  - vertexA: 31
+    vertexB: 10
+    vertexC: 11
+    center: {x: -2.5, y: 0.083, z: 0.33333334}
+    neighbors: 090000002000000022000000
+  - vertexA: 31
+    vertexB: 11
+    vertexC: 30
+    center: {x: -3.389, y: 0.083, z: 0.6666667}
+    neighbors: 1f00000021000000
+  - vertexA: 33
+    vertexB: 34
+    vertexC: 35
+    center: {x: -4, y: 0.083, z: 3.0556667}
+    neighbors: 250000002d000000
+  - vertexA: 36
+    vertexB: 30
+    vertexC: 29
+    center: {x: -4, y: 0.083, z: 1.111}
+    neighbors: 1f00000026000000
+  - vertexA: 33
+    vertexB: 35
+    vertexC: 36
+    center: {x: -4.111, y: 0.083, z: 2.4443333}
+    neighbors: 2300000026000000
+  - vertexA: 33
+    vertexB: 36
+    vertexC: 29
+    center: {x: -4.222, y: 0.083, z: 1.8333334}
+    neighbors: 2400000025000000
+  - vertexA: 32
+    vertexB: 31
+    vertexC: 37
+    center: {x: -1.6666666, y: 0.083, z: 1.111}
+    neighbors: 200000002a000000
+  - vertexA: 38
+    vertexB: 39
+    vertexC: 40
+    center: {x: -1.611, y: 0.083, z: 3.0003335}
+    neighbors: 290000002f000000
+  - vertexA: 38
+    vertexB: 40
+    vertexC: 41
+    center: {x: -1.1666666, y: 0.083, z: 2.889}
+    neighbors: 280000002b000000
+  - vertexA: 41
+    vertexB: 32
+    vertexC: 37
+    center: {x: -1.2776667, y: 0.083, z: 1.722}
+    neighbors: 270000002b000000
+  - vertexA: 41
+    vertexB: 37
+    vertexC: 38
+    center: {x: -1.5553333, y: 0.083, z: 2.2776668}
+    neighbors: 290000002a000000
+  - vertexA: 42
+    vertexB: 43
+    vertexC: 40
+    center: {x: -0.22233333, y: 0.083, z: 3.6113331}
+    neighbors: 2f00000031000000
+  - vertexA: 34
+    vertexB: 33
+    vertexC: 44
+    center: {x: -4.111, y: 0.083, z: 3.6113331}
+    neighbors: 230000002e000000
+  - vertexA: 39
+    vertexB: 34
+    vertexC: 44
+    center: {x: -3.4443333, y: 0.083, z: 3.6113331}
+    neighbors: 2d00000030000000
+  - vertexA: 42
+    vertexB: 40
+    vertexC: 39
+    center: {x: -1, y: 0.083, z: 3.6113331}
+    neighbors: 280000002c00000030000000
+  - vertexA: 42
+    vertexB: 39
+    vertexC: 44
+    center: {x: -2.2220001, y: 0.083, z: 4.0556664}
+    neighbors: 2e0000002f000000
+  - vertexA: 45
+    vertexB: 43
+    vertexC: 42
+    center: {x: 0.22233333, y: 0.083, z: 3.6113331}
+    neighbors: 2c00000034000000
+  - vertexA: 46
+    vertexB: 47
+    vertexC: 48
+    center: {x: 3.8333333, y: 0.083, z: 3.9446666}
+    neighbors: 33000000
+  - vertexA: 46
+    vertexB: 48
+    vertexC: 42
+    center: {x: 2.3333333, y: 0.083, z: 4.2223334}
+    neighbors: 3200000035000000
+  - vertexA: 49
+    vertexB: 45
+    vertexC: 42
+    center: {x: 0.6113334, y: 0.083, z: 3.4446666}
+    neighbors: 3100000035000000
+  - vertexA: 49
+    vertexB: 42
+    vertexC: 48
+    center: {x: 1.2223333, y: 0.083, z: 3.6113331}
+    neighbors: 330000003400000036000000
+  - vertexA: 49
+    vertexB: 48
+    vertexC: 50
+    center: {x: 1.9446667, y: 0.083, z: 3.2223332}
+    neighbors: 3500000039000000
+  - vertexA: 51
+    vertexB: 52
+    vertexC: 19
+    center: {x: 3.8333333, y: 0.083, z: 1}
+    neighbors: 38000000
+  - vertexA: 51
+    vertexB: 19
+    vertexC: 18
+    center: {x: 2.7223332, y: 0.083, z: 0.5}
+    neighbors: 10000000370000003a000000
+  - vertexA: 50
+    vertexB: 53
+    vertexC: 49
+    center: {x: 1.8336668, y: 0.083, z: 2.611}
+    neighbors: 360000003b000000
+  - vertexA: 51
+    vertexB: 18
+    vertexC: 49
+    center: {x: 1.6113334, y: 0.083, z: 1.3889999}
+    neighbors: 380000003b000000
+  - vertexA: 51
+    vertexB: 49
+    vertexC: 53
+    center: {x: 1.9446667, y: 0.083, z: 2}
+    neighbors: 390000003a000000
