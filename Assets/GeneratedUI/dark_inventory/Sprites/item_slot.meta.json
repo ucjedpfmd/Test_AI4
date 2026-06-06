@@ -1,0 +1,10 @@
+﻿{
+    "screenId": "dark_inventory",
+    "assetId": "item_slot",
+    "kind": "slot",
+    "prompt": "dark fantasy RPG inventory UI, premium mobile game, ornate iron and gold frame, high contrast, clean empty center, no text. square RPG item slot frame, worn gold trim, dark inset, transparent background, no item inside. transparent background, isolated UI asset. designed for 9-slice scaling, clean borders, no text.",
+    "size": "512x512",
+    "transparent": true,
+    "nineSliceBorder": 72,
+    "generatedAt": "2026-06-06 23:37:56"
+}

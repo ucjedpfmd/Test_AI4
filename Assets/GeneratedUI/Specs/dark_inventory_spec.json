@@ -1,0 +1,88 @@
+{
+    "screenId": "dark_inventory",
+    "displayName": "Dark Fantasy Inventory",
+    "referenceResolution": {
+        "x": 1920.0,
+        "y": 1080.0
+    },
+    "themePrompt": "dark fantasy RPG inventory UI, premium mobile game, ornate iron and gold frame, high contrast, clean empty center, no text",
+    "assets": [
+        {
+            "id": "panel_bg",
+            "kind": "panel",
+            "prompt": "large inventory panel background, ornate metal border, subtle leather surface, transparent center, no text",
+            "size": "1024x1024",
+            "transparent": true,
+            "nineSliceBorder": 128,
+            "fallbackColor": "#2A3038"
+        },
+        {
+            "id": "item_slot",
+            "kind": "slot",
+            "prompt": "square RPG item slot frame, worn gold trim, dark inset, transparent background, no item inside",
+            "size": "512x512",
+            "transparent": true,
+            "nineSliceBorder": 72,
+            "fallbackColor": "#4B3F2B"
+        }
+    ],
+    "panels": [
+        {
+            "id": "inventory_panel",
+            "assetId": "panel_bg",
+            "anchorMin": {
+                "x": 0.08,
+                "y": 0.08
+            },
+            "anchorMax": {
+                "x": 0.92,
+                "y": 0.88
+            },
+            "anchoredPosition": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "sizeDelta": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "layout": "grid",
+            "columns": 5,
+            "childCount": 20,
+            "cellSize": {
+                "x": 150.0,
+                "y": 150.0
+            },
+            "spacing": {
+                "x": 18.0,
+                "y": 18.0
+            },
+            "childAssetId": "item_slot"
+        }
+    ],
+    "texts": [
+        {
+            "id": "title",
+            "parentPanelId": "inventory_panel",
+            "text": "Inventory",
+            "fontSize": 54,
+            "color": "#F4D48A",
+            "anchorMin": {
+                "x": 0.5,
+                "y": 1.0
+            },
+            "anchorMax": {
+                "x": 0.5,
+                "y": 1.0
+            },
+            "anchoredPosition": {
+                "x": 0.0,
+                "y": -58.0
+            },
+            "sizeDelta": {
+                "x": 720.0,
+                "y": 90.0
+            }
+        }
+    ]
+}

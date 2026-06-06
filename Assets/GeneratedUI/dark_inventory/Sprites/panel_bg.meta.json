@@ -1,0 +1,10 @@
+﻿{
+    "screenId": "dark_inventory",
+    "assetId": "panel_bg",
+    "kind": "panel",
+    "prompt": "dark fantasy RPG inventory UI, premium mobile game, ornate iron and gold frame, high contrast, clean empty center, no text. large inventory panel background, ornate metal border, subtle leather surface, transparent center, no text. transparent background, isolated UI asset. designed for 9-slice scaling, clean borders, no text.",
+    "size": "1024x1024",
+    "transparent": true,
+    "nineSliceBorder": 128,
+    "generatedAt": "2026-06-06 23:37:56"
+}
